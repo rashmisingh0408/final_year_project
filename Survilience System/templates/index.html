@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Surveillance Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  
+  <div class="background-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+
+  <main class="dashboard">
+    <header class="glass-panel header">
+      <div class="title-area">
+        <h1><span class="icon">🛡️</span> Surveillance Hub</h1>
+        <p class="subtitle">AI Face Recognition & Alerts</p>
+      </div>
+      <div class="status-indicator">
+        <span class="pulse-dot"></span>
+        <span class="status-text">System Active</span>
+      </div>
+    </header>
+
+    <div class="glass-panel video-wrapper">
+      <div class="video-overlay">
+        <div class="corner top-left"></div>
+        <div class="corner top-right"></div>
+        <div class="corner bottom-left"></div>
+        <div class="corner bottom-right"></div>
+      </div>
+      <!-- 👇 This is where the video feed comes from -->
+      <img src="{{ url_for('video') }}" class="camera-feed" alt="Camera Feed">
+    </div>
+
+    <footer class="glass-panel footer">
+      <p>Secure connection established. Telegram alerts enabled for unknown entities.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
